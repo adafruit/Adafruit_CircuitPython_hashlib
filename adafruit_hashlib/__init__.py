@@ -30,8 +30,7 @@ except ImportError:
 
 
 try:
-    from hashlib import md5, sha1, sha224, sha256, sha512
-    from hashlib import sha3_384 as sha384
+    from hashlib import md5, sha1, sha224, sha256, sha384, sha512
 except ImportError:
     from adafruit_hashlib._md5 import md5
     from adafruit_hashlib._sha1 import sha1
